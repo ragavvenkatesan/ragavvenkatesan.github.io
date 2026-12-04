@@ -9,12 +9,19 @@
     document.querySelector('.sb-scrim').addEventListener('click', function () { setOpen(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
 
-    // Reveal-on-scroll.
+    var motion = document.documentElement.classList.contains('motion') && 'IntersectionObserver' in window;
+    if (motion) quietMotion();
+
+    // Reveal-on-scroll; items arriving together cascade slightly.
     var els = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window) {
         var io = new IntersectionObserver(function (entries) {
+            var k = 0;
             entries.forEach(function (e) {
-                if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+                if (e.isIntersecting) {
+                    e.target.style.setProperty('--rd', (k++ * 0.12) + 's');
+                    e.target.classList.add('in'); io.unobserve(e.target);
+                }
             });
         }, { rootMargin: '0px 0px -8% 0px' });
         els.forEach(function (el) { io.observe(el); });
@@ -103,4 +110,68 @@
             a.closest('.item').classList.toggle('open');
         });
     });
+
+    function quietMotion() {
+        // 1. Line art draws itself in when it scrolls into view.
+        var shapes = 'path, line, polyline, polygon, circle, ellipse, rect';
+        var inkIO = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                if (!e.isIntersecting) return;
+                var svg = e.target;
+                inkIO.unobserve(svg);
+                svg.classList.add('inked');
+                setTimeout(function () { // hand back to plain strokes once drawn
+                    svg.classList.remove('ink-ready', 'inked'); svg.classList.add('ink-done');
+                }, 3200);
+            });
+        }, { rootMargin: '0px 0px -6% 0px' });
+        document.querySelectorAll('svg.motif').forEach(function (svg) {
+            var parts = svg.querySelectorAll(shapes), n = parts.length;
+            var dur = Math.min(2.2, 1.1 + n * 0.012);
+            Array.prototype.forEach.call(parts, function (el, i) {
+                var len = 0;
+                try { len = el.getTotalLength(); } catch (err) { }
+                if (!len) return;
+                el.classList.add('ink');
+                el.style.setProperty('--len', Math.ceil(len) + 1);
+                el.style.setProperty('--d', (i / Math.max(n, 1) * 0.7).toFixed(3) + 's');
+            });
+            svg.style.setProperty('--dur', dur + 's');
+            svg.style.setProperty('--fd', (dur * 0.6).toFixed(2) + 's');
+            svg.classList.add('ink-ready');
+            svg.getBoundingClientRect(); // commit the undrawn state before observing
+            inkIO.observe(svg);
+        });
+
+        // 2. Layered heroes and the reading-progress hairline, one rAF per scroll.
+        var heroes = document.querySelectorAll('.hero, .page-hero, .stage-hero');
+        var zari = document.querySelector('.zari');
+        var queued = false;
+        var update = function () {
+            queued = false;
+            var vh = window.innerHeight;
+            heroes.forEach(function (h) {
+                var r = h.getBoundingClientRect();
+                if (r.bottom < -200 || r.top > vh) return;
+                h.style.setProperty('--py', Math.round(Math.max(0, -r.top)));
+            });
+            var max = document.documentElement.scrollHeight - vh;
+            zari.style.setProperty('--progress', max > 200 ? Math.min(1, window.scrollY / max).toFixed(4) : 0);
+        };
+        var onScroll = function () { if (!queued) { queued = true; requestAnimationFrame(update); } };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('resize', onScroll);
+        update();
+
+        // 3. A soft light that follows the pointer across framed panels.
+        if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+            document.addEventListener('pointermove', function (e) {
+                var t = e.target.closest && e.target.closest('.frame, .cv-plaque, .gc-img');
+                if (!t) return;
+                var r = t.getBoundingClientRect();
+                t.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+                t.style.setProperty('--my', (e.clientY - r.top) + 'px');
+            }, { passive: true });
+        }
+    }
 })();

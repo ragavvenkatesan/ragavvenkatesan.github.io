@@ -855,3 +855,56 @@ body.lb-open { overflow: hidden; }
 /* Music: square band badges need more height than wordmarks */
 .world-music .band-grid .band .logo { height: 96px; }
 .band .logo img[alt="Sugar Bones logo"], .band .logo img[alt="Sludge Factory logo"] { max-height: 96px; }
+
+/* ==========================================================================
+   Quiet motion. Everything here is off under prefers-reduced-motion
+   (the "motion" class is only set when motion is allowed).
+   ========================================================================== */
+
+/* Line art draws itself in, like ink, when it scrolls into view. */
+html.motion .motif:not(.ink-ready):not(.ink-done) { opacity: 0; animation: motif-fallback 0s 2.5s forwards; } /* if JS never runs */
+@keyframes motif-fallback { to { opacity: 1; } }
+.motif.ink-ready .ink { stroke-dasharray: var(--len) var(--len); stroke-dashoffset: var(--len); }
+.motif.ink-ready [fill="currentColor"] { fill-opacity: 0; transition: fill-opacity .8s ease var(--fd, 1s); }
+.motif.inked .ink { stroke-dashoffset: 0; transition: stroke-dashoffset var(--dur, 1.6s) cubic-bezier(.45, .05, .25, 1) var(--d, 0s); }
+.motif.inked [fill="currentColor"] { fill-opacity: 1; }
+
+/* Layered hero: the kolam grid and line art drift slower than the page. */
+html.motion .hero::before { translate: 0 calc(var(--py, 0) * .32px); }
+html.motion .hero > .hero-motif,
+html.motion .page-hero > .hero-motif { translate: 0 calc(var(--py, 0) * .2px); }
+html.motion .side-gopuram { translate: 0 calc(var(--py, 0) * -.07px); }
+html.motion .stage-hero .bg { translate: 0 calc(var(--py, 0) * .38px); }
+html.motion .page-crest { translate: 0 calc(var(--py, 0) * .1px); }
+
+/* Reveals arrive in a gentle cascade. */
+html.motion .reveal { transition-delay: var(--rd, 0s); }
+
+/* The zari hairline fills with gold as you read down the page. */
+.zari::after {
+    content: ""; position: absolute; inset: 0; background: inherit; opacity: 0;
+    transform: scaleX(var(--progress, 0)); transform-origin: left; filter: brightness(1.35);
+}
+html.motion .zari::after { opacity: 1; }
+
+/* A soft lamp-light that follows the pointer across framed panels. */
+@property --glow { syntax: "<number>"; inherits: true; initial-value: 0; }
+@media (hover: hover) and (pointer: fine) {
+    html.motion .frame,
+    html.motion .cv-plaque,
+    html.motion .gc-img { transition: --glow .5s ease, border-color .3s; }
+    html.motion .frame {
+        background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(181, 156, 109, calc(var(--glow) * .07)), transparent 70%);
+    }
+    html.motion .cv-plaque,
+    html.motion .cv-plaque:hover {
+        background:
+            radial-gradient(220px circle at var(--mx, 50%) var(--my, 0%), rgba(181, 156, 109, calc(var(--glow) * .16)), transparent 70%),
+            radial-gradient(ellipse at 50% 0%, rgba(181, 156, 109, .08), transparent 70%);
+    }
+    html.motion .gc-img::after {
+        content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+        background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(214, 190, 140, calc(var(--glow) * .14)), transparent 70%);
+    }
+    html.motion :is(.frame, .cv-plaque, .gc-img):hover { --glow: 1; }
+}

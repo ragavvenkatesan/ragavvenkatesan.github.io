@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/css/academicons.css">
     <link rel="stylesheet" href="/css/font-awesome.min.css">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
-    <link rel="stylesheet" href="/css/modern.css">
+    <link rel="stylesheet" href="/css/modern.css?v={{ site.time | date: '%s' }}">
 
     <script async src="https://www.google-analytics.com/analytics.js"></script>
     <script>
@@ -96,6 +96,6 @@
         {{ content }}
     </main>
 
-    <script src="/js/modern.js" defer></script>
+    <script src="/js/modern.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>

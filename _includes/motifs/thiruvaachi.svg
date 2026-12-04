@@ -1,0 +1,34 @@
+<svg class="motif motif-thiruvaachi" viewBox="0 0 160 206" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M18 112A62 62 0 0 1 142 112"/>
+<path d="M28 112A52 52 0 0 1 132 112"/>
+<path d="M18.0 107.0Q3.0 105.5 3.0 112.0Q18.0 113.0 18.0 117.0"/>
+<path d="M21.4 91.1Q7.3 85.8 5.6 92.1Q19.9 96.9 18.8 100.8"/>
+<path d="M28.8 76.7Q16.6 67.9 13.3 73.5Q25.8 81.9 23.8 85.3"/>
+<path d="M39.7 64.6Q30.1 53.0 25.6 57.6Q35.5 68.9 32.6 71.7"/>
+<path d="M53.3 55.8Q47.1 42.1 41.5 45.3Q48.1 58.8 44.7 60.8"/>
+<path d="M68.8 50.8Q66.3 35.9 60.1 37.6Q63.0 52.4 59.1 53.4"/>
+<path d="M85.0 50.0Q86.5 35.0 80.0 35.0Q79.0 50.0 75.0 50.0"/>
+<path d="M100.9 53.4Q106.2 39.3 99.9 37.6Q95.1 51.9 91.2 50.8"/>
+<path d="M115.3 60.8Q124.1 48.6 118.5 45.3Q110.1 57.8 106.7 55.8"/>
+<path d="M127.4 71.7Q139.0 62.1 134.4 57.6Q123.1 67.5 120.3 64.6"/>
+<path d="M136.2 85.3Q149.9 79.1 146.7 73.5Q133.2 80.1 131.2 76.7"/>
+<path d="M141.2 100.8Q156.1 98.3 154.4 92.1Q139.6 95.0 138.6 91.1"/>
+<path d="M142.0 117.0Q157.0 118.5 157.0 112.0Q142.0 111.0 142.0 107.0"/>
+<circle cx="35.6" cy="100.1" r="1.3" fill="currentColor" stroke="none"/>
+<circle cx="40.2" cy="89.0" r="1.3" fill="currentColor" stroke="none"/>
+<circle cx="47.5" cy="79.5" r="1.3" fill="currentColor" stroke="none"/>
+<circle cx="57.0" cy="72.2" r="1.3" fill="currentColor" stroke="none"/>
+<circle cx="68.1" cy="67.6" r="1.3" fill="currentColor" stroke="none"/>
+<circle cx="80.0" cy="66.0" r="1.3" fill="currentColor" stroke="none"/>
+<circle cx="91.9" cy="67.6" r="1.3" fill="currentColor" stroke="none"/>
+<circle cx="103.0" cy="72.2" r="1.3" fill="currentColor" stroke="none"/>
+<circle cx="112.5" cy="79.5" r="1.3" fill="currentColor" stroke="none"/>
+<circle cx="119.8" cy="89.0" r="1.3" fill="currentColor" stroke="none"/>
+<circle cx="124.4" cy="100.1" r="1.3" fill="currentColor" stroke="none"/>
+<path d="M80 32L85 22L80 12L75 22Z"/>
+<path d="M18 112V196M28 112V196M142 112V196M132 112V196"/>
+<path d="M12 112H34M126 112H148"/>
+<path d="M8 196H152M14 202H146"/>
+<path d="M80 196Q62 186 56 170Q72 174 80 190Q88 174 104 170Q98 186 80 196Z"/>
+<path d="M80 190Q76 176 80 162Q84 176 80 190Z"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg class="motif motif-mridangam" viewBox="0 0 140 72" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M24 16Q70 4 116 16"/>
+<path d="M24 56Q70 68 116 56"/>
+<ellipse cx="24" cy="36" rx="7" ry="20"/>
+<ellipse cx="116" cy="36" rx="8" ry="21"/>
+<ellipse cx="118" cy="36" rx="3.5" ry="9" fill="currentColor" opacity=".55"/>
+<ellipse cx="22" cy="36" rx="2.6" ry="7" opacity=".7"/>
+<path d="M26 20L114 27M26 28L114 18" opacity=".55" stroke-width=".7"/>
+<path d="M26 28L114 36M26 36L114 27" opacity=".55" stroke-width=".7"/>
+<path d="M26 36L114 45M26 44L114 36" opacity=".55" stroke-width=".7"/>
+<path d="M26 44L114 54M26 52L114 45" opacity=".55" stroke-width=".7"/>
+<path d="M60 9V63M80 9V63" opacity=".4"/>
+<path d="M14 66H126" opacity=".5"/>
+</svg>

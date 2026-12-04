@@ -1,0 +1,10 @@
+<svg class="motif motif-annam" viewBox="0 0 130 100" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M36 66Q24 54 28 40Q32 30 30 22Q28 14 20 16L12 20L21 22Q24 26 22 34Q16 52 30 70"/>
+<circle cx="23" cy="18" r="1.1" fill="currentColor" stroke="none"/>
+<path d="M30 70Q42 88 72 86Q100 84 110 66Q114 56 108 48"/>
+<path d="M36 66Q60 74 88 64Q100 58 108 48"/>
+<path d="M108 48Q100 36 104 24Q112 30 114 42Q122 32 120 20Q128 32 122 50Q118 60 110 66"/>
+<path d="M48 70Q66 54 92 56Q78 66 52 72" opacity=".7"/>
+<path d="M60 64Q72 60 84 61M64 68Q74 65 84 66" opacity=".5" stroke-width=".7"/>
+<path d="M18 92Q38 86 58 92Q78 98 98 92Q110 88 122 92" opacity=".6"/>
+</svg>

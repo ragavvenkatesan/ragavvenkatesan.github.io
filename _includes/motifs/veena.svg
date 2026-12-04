@@ -1,0 +1,34 @@
+<svg class="motif motif-veena" viewBox="0 0 100 256" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M50 44Q48 22 60 12Q72 4 76 14Q78 24 66 24Q60 24 62 18"/>
+<circle cx="66" cy="14" r="1.2" fill="currentColor" stroke="none"/>
+<path d="M42 44H58V184H42Z"/>
+<circle cx="74" cy="66" r="13"/>
+<path d="M58 62H61"/>
+<path d="M40 56H60" opacity=".7"/>
+<path d="M40 65H60" opacity=".7"/>
+<path d="M40 74H60" opacity=".7"/>
+<path d="M40 83H60" opacity=".7"/>
+<path d="M40 92H60" opacity=".7"/>
+<path d="M40 101H60" opacity=".7"/>
+<path d="M40 110H60" opacity=".7"/>
+<path d="M40 119H60" opacity=".7"/>
+<path d="M40 128H60" opacity=".7"/>
+<path d="M40 137H60" opacity=".7"/>
+<path d="M40 146H60" opacity=".7"/>
+<path d="M40 155H60" opacity=".7"/>
+<path d="M40 164H60" opacity=".7"/>
+<path d="M40 173H60" opacity=".7"/>
+<circle cx="50" cy="216" r="36"/>
+<circle cx="50" cy="216" r="27" opacity=".6"/>
+<path d="M46 44V238M50 44V238M54 44V238" opacity=".55" stroke-width=".6"/>
+<path d="M40 232H60"/>
+<path d="M44 44V40H56V44"/>
+<circle cx="68.0" cy="216.0" r="1.2" fill="currentColor" stroke="none"/>
+<circle cx="62.7" cy="228.7" r="1.2" fill="currentColor" stroke="none"/>
+<circle cx="50.0" cy="234.0" r="1.2" fill="currentColor" stroke="none"/>
+<circle cx="37.3" cy="228.7" r="1.2" fill="currentColor" stroke="none"/>
+<circle cx="32.0" cy="216.0" r="1.2" fill="currentColor" stroke="none"/>
+<circle cx="37.3" cy="203.3" r="1.2" fill="currentColor" stroke="none"/>
+<circle cx="50.0" cy="198.0" r="1.2" fill="currentColor" stroke="none"/>
+<circle cx="62.7" cy="203.3" r="1.2" fill="currentColor" stroke="none"/>
+</svg>

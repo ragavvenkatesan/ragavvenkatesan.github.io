@@ -1,0 +1,22 @@
+<svg class="motif motif-vilakku" viewBox="0 0 120 236" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M60 6L64 20H56Z"/>
+<circle cx="60" cy="25" r="4"/>
+<path d="M60 29V102"/>
+<ellipse cx="60" cy="46" rx="6" ry="3"/>
+<ellipse cx="60" cy="74" rx="8" ry="3.5"/>
+<ellipse cx="60" cy="96" rx="12" ry="3"/>
+<ellipse cx="60" cy="112" rx="42" ry="6"/>
+<path d="M18 112Q22 128 60 130Q98 128 102 112"/>
+<path d="M20 94Q25 103.1 20 108Q15 103.1 20 94Z"/>
+<path d="M40 90Q45 99.1 40 104Q35 99.1 40 90Z"/>
+<path d="M60 89Q65 98.1 60 103Q55 98.1 60 89Z"/>
+<path d="M80 90Q85 99.1 80 104Q75 99.1 80 90Z"/>
+<path d="M100 94Q105 103.1 100 108Q95 103.1 100 94Z"/>
+<path d="M60 130V196"/>
+<ellipse cx="60" cy="146" rx="7" ry="3"/>
+<ellipse cx="60" cy="168" rx="9" ry="3.5"/>
+<ellipse cx="60" cy="186" rx="6" ry="2.5"/>
+<path d="M30 226Q36 202 60 200Q84 202 90 226"/>
+<ellipse cx="60" cy="226" rx="46" ry="7"/>
+<path d="M40 214Q60 220 80 214" opacity=".6"/>
+</svg>

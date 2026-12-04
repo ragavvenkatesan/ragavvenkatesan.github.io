@@ -1,0 +1,11 @@
+<svg class="motif motif-tumbler" viewBox="0 -12 110 108" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<ellipse cx="55" cy="72" rx="46" ry="5"/>
+<path d="M9 72L18 92H92L101 72"/>
+<path d="M16 86H94" opacity=".5"/>
+<ellipse cx="55" cy="24" rx="20" ry="4"/>
+<path d="M35 24L39 74M75 24L71 74"/>
+<path d="M36 33H74M38 64H72" opacity=".6"/>
+<path d="M45 18Q41 12 45 7Q49 2 45 -4" opacity=".6"/>
+<path d="M55 16Q51 9 55 3Q59 -3 55 -9" opacity=".6"/>
+<path d="M65 18Q61 12 65 7Q69 2 65 -4" opacity=".6"/>
+</svg>

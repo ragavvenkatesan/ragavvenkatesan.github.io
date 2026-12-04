@@ -66,6 +66,15 @@ strong { color: var(--ink); font-weight: 500; }
 .hero > .hero-motif { right: max(-40px, calc((100vw - var(--max)) / 2 - 300px)); bottom: -10px; width: 330px; opacity: .13; }
 .hero > .hero-motif.peacock { right: calc((100vw - var(--max)) / 2 - 20px); bottom: 8px; width: 460px; opacity: .085; }
 .page-hero > .hero-motif.small { right: calc((100vw - var(--max)) / 2); bottom: 0; width: 150px; opacity: .14; }
+.page-hero > .hero-motif.small.elephant { width: 210px; top: 62px; bottom: auto; opacity: .32; }
+.page-hero > .hero-motif.small.vilakku { width: 104px; bottom: 14px; opacity: .3; }
+.page-hero > .hero-motif.small.thiruvaachi { width: 150px; bottom: 14px; opacity: .26; }
+.hero > .hero-motif.veena { right: calc((100vw - var(--max)) / 2 + 20px); bottom: 40px; width: 120px; opacity: .3; }
+/* one small crest per page, set into the top edge of the title frame */
+.page-crest { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); z-index: 2; padding: 0 16px; background: var(--bg); color: var(--gold); opacity: .85; pointer-events: none; }
+.page-crest .motif { width: 100%; }
+.crest-lotus { width: 136px; } .crest-kolam { width: 104px; } .crest-kumbham { width: 98px; } .crest-olai { width: 150px; }
+.crest-mridangam { width: 146px; } .crest-tumbler { width: 108px; } .crest-annam { width: 134px; }
 
 /* double hairline with small gopuram "teeth" between: a temple wall band */
 .temple-band {
@@ -601,6 +610,7 @@ body::before { display: none; }
 .hero { padding: 110px 0 100px; }
 .hero > .hero-motif { right: 24px; }
 .hero > .hero-motif.peacock { right: 24px; }
+.hero > .hero-motif.veena { right: 56px; }
 .page-hero { padding: 90px 0 44px; }
 .page-hero > .hero-motif.small { right: 48px; }
 .legacy { padding: 80px 0 90px; }

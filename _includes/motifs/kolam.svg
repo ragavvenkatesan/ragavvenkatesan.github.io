@@ -1,0 +1,18 @@
+<svg class="motif motif-kolam" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M50 50C56.0 66.0 90.0 65.0 90.0 50.0C90.0 35.0 56.0 34.0 50 50"/>
+<circle cx="74" cy="50" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M50 50C34.0 56.0 35.0 90.0 50.0 90.0C65.0 90.0 66.0 56.0 50 50"/>
+<circle cx="50" cy="74" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M50 50C44.0 34.0 10.0 35.0 10.0 50.0C10.0 65.0 44.0 66.0 50 50"/>
+<circle cx="26" cy="50" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M50 50C66.0 44.0 65.0 10.0 50.0 10.0C35.0 10.0 34.0 44.0 50 50"/>
+<circle cx="50" cy="26" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="23" cy="23" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="23" cy="77" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="77" cy="23" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="77" cy="77" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M50 3C82 -1 99 18 97 50C99 82 82 99 50 97C18 99 1 82 3 50C1 18 18 -1 50 3Z" opacity=".85"/>
+<path d="M50 3Q50 8 46 12M50 3Q50 8 54 12M97 50Q92 50 88 46M97 50Q92 50 88 54M50 97Q50 92 46 88M50 97Q50 92 54 88M3 50Q8 50 12 46M3 50Q8 50 12 54" opacity=".6"/>
+<circle cx="50" cy="50" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="50" cy="50" r="7"/>
+</svg>

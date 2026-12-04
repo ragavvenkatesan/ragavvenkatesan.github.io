@@ -1,0 +1,32 @@
+---
+layout: modern
+world: music
+title: Photography
+description: Live stage photography by Ragav Venkatesan, Seattle.
+---
+{% assign gals = site.data.photography %}
+
+<section class="page-hero">
+    <div class="ornament bottom" aria-hidden="true">{% include motifs/flourish.svg %}</div>
+    <div class="hero-motif small peacock" aria-hidden="true">{% include motifs/peacock.svg %}</div>
+    <div class="container">
+        <h1 class="display">Photography<span class="ta-title" lang="ta">புகைப்படக்கலை</span></h1>
+        <p class="role-line">Live stage photography · Seattle</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="gallery-grid">
+            {% for g in gals %}
+            <a class="gallery-card reveal" href="/photography/{{ g.slug }}.html" data-year="{{ g.year }}">
+                <span class="gc-img"><img src="/img/photography/{{ g.slug }}/cover.jpg" alt="{{ g.title | escape }}" loading="lazy" decoding="async"></span>
+                <span class="gc-meta">
+                    <span class="gc-year">{{ g.year }} · {{ g.photos | size }} photos</span>
+                    <span class="gc-title">{{ g.title }}</span>
+                </span>
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+</section>

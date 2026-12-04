@@ -38,6 +38,42 @@
         setM();
     }
 
+    // Gallery: full-screen viewer with arrow keys and swipe.
+    var shots = Array.prototype.slice.call(document.querySelectorAll('.photo-grid .ph'));
+    var lb = document.querySelector('.lightbox');
+    if (shots.length && lb) {
+        document.body.appendChild(lb); // escape the main column so it covers the sidebar too
+        var lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.lb-cap'), cur = 0;
+        var title = document.querySelector('.photo-grid').dataset.gallery;
+        var show = function (i) {
+            cur = (i + shots.length) % shots.length;
+            lbImg.src = shots[cur].href;
+            lbImg.alt = shots[cur].querySelector('img').alt;
+            lbCap.textContent = title + ' · ' + (cur + 1) + ' / ' + shots.length;
+            new Image().src = shots[(cur + 1) % shots.length].href; // preload next
+        };
+        var open = function (i) { show(i); lb.hidden = false; document.body.classList.add('lb-open'); lb.querySelector('.lb-close').focus(); };
+        var close = function () { lb.hidden = true; document.body.classList.remove('lb-open'); shots[cur].focus(); };
+        shots.forEach(function (a, i) { a.addEventListener('click', function (e) { e.preventDefault(); open(i); }); });
+        lb.querySelector('.lb-close').addEventListener('click', close);
+        lb.querySelector('.lb-prev').addEventListener('click', function () { show(cur - 1); });
+        lb.querySelector('.lb-next').addEventListener('click', function () { show(cur + 1); });
+        lb.addEventListener('click', function (e) { if (e.target === lb || e.target.classList.contains('lb-frame')) close(); });
+        document.addEventListener('keydown', function (e) {
+            if (lb.hidden) return;
+            if (e.key === 'Escape') close();
+            else if (e.key === 'ArrowLeft') show(cur - 1);
+            else if (e.key === 'ArrowRight') show(cur + 1);
+        });
+        var x0 = null;
+        lb.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+        lb.addEventListener('touchend', function (e) {
+            if (x0 === null) return;
+            var dx = e.changedTouches[0].clientX - x0; x0 = null;
+            if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1));
+        });
+    }
+
     // Publications: filter by type, expand abstracts.
     var items = document.querySelectorAll('.pitems .item');
     if (!items.length) return;

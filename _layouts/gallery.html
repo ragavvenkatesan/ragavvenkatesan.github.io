@@ -1,0 +1,48 @@
+---
+layout: modern
+---
+{% assign gals = site.data.photography %}
+{% for x in gals %}{% if x.slug == page.gallery %}{% assign g = x %}{% assign gi = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_i = gi | minus: 1 %}{% assign next_i = gi | plus: 1 %}
+{% assign dir = '/img/photography/' | append: g.slug | append: '/' %}
+
+<section class="page-hero">
+    <div class="ornament bottom" aria-hidden="true">{% include motifs/flourish.svg %}</div>
+    <div class="hero-motif small peacock" aria-hidden="true">{% include motifs/peacock.svg %}</div>
+    <div class="container">
+        <a class="crumb" href="/photography.html"><i class="fas fa-arrow-left"></i> Photography <span class="ta-inline" lang="ta">· புகைப்படக்கலை</span></a>
+        <h1 class="display">{{ g.title }}</h1>
+        <p class="role-line">{{ g.year }} · {{ g.photos | size }} photographs</p>
+        {% if g.note != '' %}<p class="lede gallery-note">{{ g.note }}</p>{% endif %}
+    </div>
+</section>
+
+<section class="section" style="padding-top:28px">
+    <div class="container">
+        <div class="photo-grid" data-gallery="{{ g.title | escape }}">
+            {% for p in g.photos %}
+            <a class="ph" href="{{ dir }}{{ p.f }}.jpg" data-w="{{ p.w }}" data-h="{{ p.h }}">
+                <img src="{{ dir }}{{ p.f }}-sm.jpg" width="{{ p.w }}" height="{{ p.h }}" loading="lazy" decoding="async"
+                     alt="{{ g.title | escape }}, photo {{ forloop.index }} of {{ g.photos | size }}">
+            </a>
+            {% endfor %}
+        </div>
+
+        <nav class="gallery-nav" aria-label="More galleries">
+            {% if gi > 0 %}{% assign pg = gals[prev_i] %}
+            <a class="gn prev" href="/photography/{{ pg.slug }}.html"><span class="gn-dir"><i class="fas fa-arrow-left"></i> Newer</span><span class="gn-title">{{ pg.title }}</span><span class="gn-year">{{ pg.year }}</span></a>
+            {% else %}<span></span>{% endif %}
+            <a class="gn all" href="/photography.html" aria-label="All galleries"><span class="gn-orn" aria-hidden="true"></span></a>
+            {% if next_i < gals.size %}{% assign ng = gals[next_i] %}
+            <a class="gn next" href="/photography/{{ ng.slug }}.html"><span class="gn-dir">Older <i class="fas fa-arrow-right"></i></span><span class="gn-title">{{ ng.title }}</span><span class="gn-year">{{ ng.year }}</span></a>
+            {% else %}<span></span>{% endif %}
+        </nav>
+    </div>
+</section>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lb-close" aria-label="Close"><i class="fas fa-times"></i></button>
+    <button class="lb-prev" aria-label="Previous photo"><i class="fas fa-chevron-left"></i></button>
+    <figure class="lb-frame"><img alt=""><figcaption class="lb-cap"></figcaption></figure>
+    <button class="lb-next" aria-label="Next photo"><i class="fas fa-chevron-right"></i></button>
+</div>

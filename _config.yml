@@ -6,3 +6,10 @@ url: https://ragav.net
 github_username:  ragavvenkatesan
 # Build settings
 markdown: kramdown
+
+exclude:
+  - tools
+  - "Gemfile 2"
+  - Gemfile
+  - Gemfile.lock
+  - vendor

@@ -2,12 +2,14 @@
 """Add a photography gallery to the site.
 
 Usage:
-    python3 tools/add_gallery.py <folder of exported JPEGs> "<Title>" <year> ["<note>"]
+    python3 tools/add_gallery.py <folder of exported JPEGs> "<Title>" <year> ["<note>"] [--slug <slug>]
 
 Example:
     python3 tools/add_gallery.py ~/Pictures/export/heavy-bloom "Heavy Bloom" 2023 "EP release show at Substation"
 
 - Photos are used in filename order; the first one becomes the cover.
+- The page address comes from the title unless --slug is given (imports from
+  Adobe Portfolio pass the Adobe slug so later imports can tell what is on the site).
 - Each photo is saved at 2000px (full-screen view) and 900px (grid), with
   camera metadata (including location) removed.
 - The new gallery is added to the top of _data/photography.json and gets a
@@ -25,16 +27,22 @@ def save(im, path, edge, q):
     return im.size
 
 def main():
-    if len(sys.argv) < 4:
+    args = sys.argv[1:]
+    want_slug = None
+    if '--slug' in args:
+        i = args.index('--slug'); want_slug = args[i + 1]; del args[i:i + 2]
+    if len(args) < 3:
         sys.exit(__doc__)
-    src, title, year = sys.argv[1], sys.argv[2], int(sys.argv[3])
-    note = sys.argv[4] if len(sys.argv) > 4 else ''
+    src, title, year = args[0], args[1], int(args[2])
+    note = args[3] if len(args) > 3 else ''
     files = sorted(f for f in os.listdir(src) if f.lower().endswith(('.jpg', '.jpeg', '.png')))
     if not files:
         sys.exit('No JPEG or PNG files in ' + src)
     data_path = os.path.join(ROOT, '_data', 'photography.json')
     gals = json.load(open(data_path))
-    slug = base = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')
+    slug = base = want_slug or re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')
+    if want_slug and any(g['slug'] == slug for g in gals):
+        sys.exit('A gallery with slug %s is already on the site.' % slug)
     n = 1
     while any(g['slug'] == slug for g in gals):
         slug = '%s-%d' % (base, n); n += 1

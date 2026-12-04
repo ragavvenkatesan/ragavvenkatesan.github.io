@@ -672,6 +672,8 @@ body::before { display: none; }
 /* ---------- Photo column: CV + book under the portrait ---------- */
 .hero-side { width: 100%; padding-top: 10px; }
 .hero-side .cv-btn { display: flex; justify-content: center; gap: 8px; width: 100%; }
+.side-gopuram { width: 104px; margin: 30px auto 0; color: var(--gold); opacity: .6; }
+.side-gopuram svg { display: block; width: 100%; height: auto; }
 .book-mini { margin-top: 18px; padding: 22px 20px 20px; text-align: center; }
 .book-mini .eyebrow { margin: 0 0 12px; }
 .book-mini .book-covers { justify-content: center; }
@@ -831,3 +833,7 @@ body.lb-open { overflow: hidden; }
 /* Contact: email as text */
 .email-link { font: italic 500 1.35em/1 var(--serif); letter-spacing: .02em; color: var(--gold); border-bottom: 1px solid var(--gold-dim); white-space: nowrap; }
 .email-link:hover { border-bottom-color: var(--gold); }
+
+/* Music: square band badges need more height than wordmarks */
+.world-music .band-grid .band .logo { height: 96px; }
+.band .logo img[alt="Sugar Bones logo"], .band .logo img[alt="Sludge Factory logo"] { max-height: 96px; }

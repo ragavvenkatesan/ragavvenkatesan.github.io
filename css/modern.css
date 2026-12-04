@@ -749,11 +749,11 @@ body::before { display: none; }
 
 /* ---------- Tamil title under each section heading ---------- */
 .ta-title {
-    display: block; margin-top: .3em;
+    display: block; margin-top: .75em;
     font: 400 max(.46em, .86rem)/1.35 var(--tamil);
     letter-spacing: .02em; text-transform: none; font-style: normal;
     color: var(--gold); opacity: .8;
 }
-h1 .ta-title, .display .ta-title { font-size: max(.4em, 1rem); margin-top: .4em; }
+h1 .ta-title, .display .ta-title { font-size: max(.4em, 1rem); margin-top: .9em; }
 .section-head .ta-title { font-size: max(.5em, .95rem); }
 .ta-inline { font-family: var(--tamil); letter-spacing: .02em; text-transform: none; }

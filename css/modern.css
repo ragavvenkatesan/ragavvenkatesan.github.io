@@ -589,7 +589,6 @@ body::before { display: none; }
 .sb-sub a::before { display: none; }
 
 .sb-foot { margin-top: auto; padding-top: 24px; }
-.sb-foot .btn { width: 100%; justify-content: center; }
 .sb-social { list-style: none; display: flex; justify-content: space-between; padding: 0; margin: 16px 0 0; }
 .sb-social a { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--ink-3); font-size: .78rem; }
 .sb-social a:hover { color: var(--gold); border-color: var(--gold); }

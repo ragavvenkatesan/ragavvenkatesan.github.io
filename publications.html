@@ -1,83 +1,45 @@
 ---
-layout: default
+layout: modern
+world: pro
+title: Publications
+description: Papers, patents, books and theses by Ragav Venkatesan.
 ---
 
-<div id="publications" class="page">
-    <div class="page-container">
-
-
-        <div class="pageheader">
-            <div class="headercontent">
-                <div class="section-container">
-
-                    <h2 class="title">Publications</h2>
-                    <div class="row">
-                        <div class="col-md-12">
-                            <p>&copy; <strong>Copyright Notice</strong>: The material presented here is only presented
+<section class="page-hero">
+    <div class="ornament bottom" aria-hidden="true">{% include motifs/flourish.svg %}</div>
+    <div class="hero-motif small" aria-hidden="true">{% include motifs/gopuram.svg %}</div>
+    <div class="container">
+        <h1 class="display">Publications</h1>
+        <p class="role-line">Papers, patents, books and theses</p>
+        <p class="notice">&copy; <strong>Copyright Notice</strong>: The material presented here is only presented
                                 to ensure timely dissemination of scholarly and technical work. Copyright and all rights
                                 therein are retained by authors, publishers or by other copyright holders. All persons
                                 copying this information are expected to adhere to the terms and constraints invoked by
                                 each author's copyright and/or copyright holders. In most cases, these works may not be
                                 reposted without the explicit permission of the copyright holders. Please contact
                                 authors for further details.</p>
-                        </div>
-                    </div>
+    </div>
+</section>
 
-                </div>
-            </div>
-        </div>
-
-
-        <div class="pagecontents">
-
-            <div class="section color-1" id="filters">
-                <div class="section-container">
-                    <div class="row">
-                        <div class="col-md-3">
-                            <h3>Filter by type:</h3>
-                        </div>
-                        <div class="col-md-6">
-                            <select id="cd-dropdown" name="cd-dropdown" class="cd-select">
-                                <option class="filter" value="all" selected>All types</option>
-                                <option class="filter" value="jpaper">Journal Papers</option>
-                                <option class="filter" value="cpaper">Conference Papers</option>
-                                <option class="filter" value="arxiv">arXiv Papers</option>
-                                <option class="filter" value="book">Books</option>
-                                <option class="filter" value="thesis">Thesis</option>
-                                <option class="filter" value="patent">Patents</option>
-                            </select>
-                        </div>
-                        <div class="col-md-3" id="sort">
-                            <span>Sort by year:</span>
-                            <div class="btn-group pull-right">
-
-                                <button type="button" data-sort="data-year" data-order="desc"
-                                    class="sort btn btn-default"><i class="icon-sort-by-order"></i></button>
-                                <button type="button" data-sort="data-year" data-order="asc"
-                                    class="sort btn btn-default"><i class="icon-sort-by-order-alt"></i></button>
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="section color-2" id="pub-grid">
-                <div class="section-container">
-                    <div class="row">
-                        <div class="col-md-12">
-                            <div class="pitems">
-
-                                {% include publications.html %}
-
-
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-        </div>
+<div class="filters">
+    <div class="container">
+        <button class="filter-btn on" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="patent">Patents</button>
+        <button class="filter-btn" data-filter="cpaper">Conference</button>
+        <button class="filter-btn" data-filter="jpaper">Journal</button>
+        <button class="filter-btn" data-filter="arxiv">arXiv</button>
+        <button class="filter-btn" data-filter="book">Books</button>
+        <button class="filter-btn" data-filter="thesis">Theses</button>
+        <span class="count"></span>
     </div>
 </div>
+
+<section class="section" style="padding-top:20px">
+    <div class="container">
+        <div class="frame scroll-panel tall">
+        <div class="pitems">
+            {% include publications.html %}
+        </div>
+        </div>
+    </div>
+</section>

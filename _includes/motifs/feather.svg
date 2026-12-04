@@ -1,0 +1,8 @@
+<svg class="motif motif-feather" viewBox="0 0 220 24" fill="none" stroke="currentColor" stroke-width=".8" stroke-linecap="round" aria-hidden="true">
+<path d="M0 12H88M132 12H220"/>
+<path d="M0 15H70M150 15H220" opacity=".5"/>
+<path d="M92 12Q110 2 128 12Q110 22 92 12Z"/>
+<path d="M100 12Q110 6 120 12Q110 18 100 12Z"/>
+<circle cx="111" cy="12" r="2" fill="currentColor" stroke="none"/>
+<circle cx="80" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="140" cy="12" r="1.2" fill="currentColor" stroke="none"/>
+</svg>

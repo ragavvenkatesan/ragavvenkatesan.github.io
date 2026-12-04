@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title %}{{ page.title }} · {% endif %}Ragav Venkatesan</title>
+    <meta name="author" content="Ragav Venkatesan">
+    <meta name="description" content="{{ page.description | default: site.description }}">
+    <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}Ragav Venkatesan">
+    <meta property="og:description" content="{{ page.description | default: site.description }}">
+    <meta property="og:image" content="{{ site.url }}/img/personal/personal-big.jpg">
+    <meta name="theme-color" content="{% if page.world == 'music' %}#14070b{% else %}#08110d{% endif %}">
+    <link rel="shortcut icon" href="/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Arima:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/academicons.css">
+    <link rel="stylesheet" href="/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+    <link rel="stylesheet" href="/css/modern.css">
+
+    <script async src="https://www.google-analytics.com/analytics.js"></script>
+    <script>
+        window.ga = window.ga || function () { (ga.q = ga.q || []).push(arguments) }; ga.l = +new Date;
+        ga('create', 'UA-87350276-2', 'auto'); ga('send', 'pageview');
+    </script>
+</head>
+
+<body class="world-{{ page.world | default: 'pro' }}">
+    <div class="zari" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">ர</span><span class="brand-name">Ragav Venkatesan</span></a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><span></span><span></span></button>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-inner">
+            <a class="sb-profile" href="/">
+                <span class="sb-arch">
+                    <span class="sb-finial" aria-hidden="true"></span>
+                    <span class="sb-portrait"><img src="/img/personal/personal-big.jpg" alt=""></span>
+                    <span class="sb-arch-base" aria-hidden="true"></span>
+                </span>
+                <span class="sb-name">Ragav Venkatesan</span>
+            </a>
+            <ul class="sb-roles">
+                <li>Principal Engineer at Nvidia</li>
+                <li>Vocals and Guitars - Chirality</li>
+                <li>Bass - Sugar Bones</li>
+                <li>Bass - Sludge Factory</li>
+                <li>Founder of Thaalam Studios</li>
+            </ul>
+            <div class="sb-flourish" aria-hidden="true">{% include motifs/flourish.svg %}</div>
+
+            {% assign pp = page.path %}
+            <nav class="sb-nav" aria-label="Main">
+                <a href="/" {% if pp == 'index.html' %}class="active"{% endif %}>Home</a>
+                <a href="/profile.html" {% if pp == 'profile.html' %}class="active"{% endif %}>Profile</a>
+                <a href="/publications.html" {% if pp == 'publications.html' %}class="active"{% endif %}>Publications</a>
+                <a href="/professional.html" {% if pp == 'professional.html' %}class="active"{% endif %}>Professional</a>
+                <div class="sb-sub">
+                    <a href="/nvidia.html" {% if pp == 'nvidia.html' %}class="active"{% endif %}>NVIDIA</a>
+                    <a href="/amazon.html" {% if pp == 'amazon.html' %}class="active"{% endif %}>Amazon</a>
+                </div>
+                <a href="/music.html" {% if pp == 'music.html' %}class="active"{% endif %}>Music</a>
+                <div class="sb-sub">
+                    <a href="https://chirality.band/" target="_blank">Chirality</a>
+                    <a href="https://sugarbonesband.com/" target="_blank">Sugar Bones</a>
+                    <a href="https://sludgefactory.band/" target="_blank">Sludge Factory</a>
+                    <a href="/thaalam.html" {% if pp == 'thaalam.html' %}class="active"{% endif %}>Thaalam Studios</a>
+                    <a href="/le-kaapi-projekt.html" {% if pp == 'le-kaapi-projekt.html' %}class="active"{% endif %}>L&egrave; Kaapi Projekt</a>
+                </div>
+                <a href="https://ragavvenkatesan.myportfolio.com/" target="_blank">Photography</a>
+                <a href="/contact.html" {% if pp == 'contact.html' %}class="active"{% endif %}>Contact Me</a>
+            </nav>
+
+            <div class="sb-foot">
+                <a href="/docs/CV_RV.pdf" class="btn" target="_blank"><i class="icon-cloud-download"></i> Curriculum Vitae</a>
+                <ul class="sb-social">
+                    <li><a target="_blank" href="https://linkedin.ragav.net" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                    <li><a target="_blank" href="https://citations.ragav.net" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
+                    <li><a target="_blank" href="https://code.ragav.net" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+                    <li><a target="_blank" href="https://open.spotify.com/artist/3ssz6wQFAbbyt5ivcaFuId" aria-label="Spotify"><i class="fab fa-spotify"></i></a></li>
+                    <li><a target="_blank" href="https://www.amazon.com/Ragav-Venkatesan/e/B071WD3Y41" aria-label="Amazon author page"><i class="fab fa-amazon"></i></a></li>
+                </ul>
+                <div class="sb-elephant" aria-hidden="true">{% include motifs/elephant.svg %}</div>
+                <p class="sb-copy">© {{ site.time | date: '%Y' }} Ragav Venkatesan · <span class="tamil" lang="ta">நன்றி</span></p>
+            </div>
+        </div>
+    </aside>
+    <div class="sb-scrim" aria-hidden="true"></div>
+
+    <main class="main">
+        {{ content }}
+    </main>
+
+    <script src="/js/modern.js" defer></script>
+</body>
+</html>

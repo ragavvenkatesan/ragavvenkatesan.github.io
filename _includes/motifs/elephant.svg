@@ -1,0 +1,14 @@
+<svg class="motif motif-elephant" viewBox="0 0 140 90" fill="none" stroke="currentColor" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M22 58C14 40 24 20 50 18C64 17 74 15 86 13C100 11 112 20 113 34C114 46 110 58 113 68C115 76 122 79 126 74"/>
+<path d="M104 44C103 56 103 66 108 74C111 79 118 82 124 79"/>
+<path d="M84 22C74 26 73 44 84 50C92 50 96 38 92 26"/>
+<circle cx="103" cy="29" r="1.1" fill="currentColor" stroke="none"/>
+<path d="M105 47C109 53 115 55 121 52"/>
+<path d="M26 60C42 66 70 66 88 56"/>
+<path d="M26 60V82M37 63V82M80 60V82M92 54V82"/>
+<path d="M22 82h18M76 82h20"/>
+<path d="M22 42C16 48 15 56 17 62"/>
+<path d="M44 19V46L50 51L56 46L62 51L68 46L72 50V16"/>
+<path d="M44 30H72M58 30L53 37L58 44L63 37Z" opacity=".7"/>
+<path d="M60 16C64 10 70 10 74 15" opacity=".7"/>
+</svg>
